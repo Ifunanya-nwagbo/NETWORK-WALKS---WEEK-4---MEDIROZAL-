@@ -32,7 +32,7 @@ I began by locating the domain's name servers and obtaining publicly available d
 
 I further used WGET to download the PDFs after getting access to it 
 
-Additionally, I used Gobuster to scan for hidden files
+Additionally, I used Gobuster to scan for hidden files.
 
 
 # Milestone 4 — Penetration Testing Report
