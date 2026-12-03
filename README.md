@@ -34,6 +34,9 @@ I further used WGET to download the PDFs after getting access to it
 
 Additionally, I used Gobuster to scan for hidden files.
 
+## ISSUES EXPERIENCED IN THE PROCESS 
+1) I couldn’t run the website effectively via chrome on Kali Linux because my network was disconnected due to the previous static IP configuration I did on my Kali Virtual machine. I resolved it using this code :
+
 ##  Summary of my findings 
 
 | # | Vulnerability | Location | Risk |
@@ -74,5 +77,15 @@ tidy files.
 <img width="658" height="509" alt="IMG_8325" src="https://github.com/user-attachments/assets/80eefe66-e09a-4f47-9124-98e3194e1cb9" />
 
 <img width="633" height="477" alt="IMG_8326" src="https://github.com/user-attachments/assets/8e518b3e-f825-4a6c-8061-7a038295383a" />
+
+<img width="604" height="467" alt="IMG_8327" src="https://github.com/user-attachments/assets/20178d63-3009-4e95-b493-3f58202f91b9" />
+
+<img width="627" height="462" alt="IMG_8328" src="https://github.com/user-attachments/assets/074ef07a-fa52-4e29-a3e2-f689c69a5809" />
+
+<img width="639" height="512" alt="IMG_8329" src="https://github.com/user-attachments/assets/5771eb56-e54a-4d47-ae4d-831390e1ab9c" />
+
+<img width="627" height="477" alt="IMG_8331" src="https://github.com/user-attachments/assets/7de6ffc2-c602-48f2-96a1-451376693ba1" />
+
+<img width="645" height="1398" alt="IMG_8330" src="https://github.com/user-attachments/assets/499a1ce6-1f92-4d94-996a-13e554a6177a" />
 
 
