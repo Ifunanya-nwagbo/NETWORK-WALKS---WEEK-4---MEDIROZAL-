@@ -22,4 +22,15 @@ Below is a table list of each tool used in the course of my research and report.
 | **WGET** | To download files from the directory |
 | **QPDF** | used to inspect, modify, decrypt, and repair PDF files. |
 | **Chrome** | To access Medizoral hospital website. |
+| **Gobuster** | To scan for hidden files in the Medizoral website
+
+
+## ACTIVITIES CARRIED OUT
+I performed reconnaissance on the medizoral.com domain using six Kali Linux tools: curl,WGET and QPDF. Each tool was used to collect a different type of information about the target.
+
+I began by locating the domain's name servers and obtaining publicly available domain registration information using WHOIS. The results provided information about domain registration and hosting 
+
+I further used WGET to download the PDFs after getting access to it 
+
+Additionally, I used Gobuster to scan for hidden files
 
