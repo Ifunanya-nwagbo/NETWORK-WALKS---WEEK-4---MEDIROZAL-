@@ -47,7 +47,7 @@ Additionally, I used Gobuster to scan for hidden files.
 
 
 ## Recommendations
-Username enumeration: When a username and password are entered incorrectly, the same error message is displayed.Never disclose which one didn't work.
+Username enumeration: When a username and password are entered incorrectly, the same error message is displayed.Never disclose which one didn't work. 
 
 
 
