@@ -66,3 +66,13 @@ tidy files.
 • Backup exposure and directory listing: Turn off directory listing for every folder. Take out or move outdated backup documents. Database backups should never be kept in a public web folder.
 
 
+## EVIDENCES COLLECTED
+<img width="614" height="472" alt="IMG_8323" src="https://github.com/user-attachments/assets/744abf11-d3dd-466d-adb3-bd45fd346f3f" />
+
+<img width="818" height="465" alt="IMG_8324" src="https://github.com/user-attachments/assets/aa024115-cba2-4d35-8371-1961c0d49115" />
+
+<img width="658" height="509" alt="IMG_8325" src="https://github.com/user-attachments/assets/80eefe66-e09a-4f47-9124-98e3194e1cb9" />
+
+<img width="633" height="477" alt="IMG_8326" src="https://github.com/user-attachments/assets/8e518b3e-f825-4a6c-8061-7a038295383a" />
+
+
