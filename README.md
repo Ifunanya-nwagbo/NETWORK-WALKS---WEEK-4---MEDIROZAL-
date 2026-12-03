@@ -34,6 +34,7 @@ I further used WGET to download the PDFs after getting access to it
 
 Additionally, I used Gobuster to scan for hidden files.
 
+
 ## ISSUES EXPERIENCED IN THE PROCESS 
 1) I couldn’t run the website effectively via chrome on Kali Linux because my network was disconnected due to the previous static IP configuration I did on my Kali Virtual machine. It had to be changed to automatic  wired connection  (DHCP). I resolved it using this code :
 
