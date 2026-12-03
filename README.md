@@ -10,7 +10,7 @@ This report includes using multiple Kali Linux tools to footprint the Medizoral.
 
 ## TOOLS USED
 The following are the tools used in this work 
-### 3) Tools Incorporated
+### Tools Incorporated
 
 Below is a table list of each tool used in the course of my research and report.
 
