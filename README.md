@@ -47,10 +47,10 @@ Additionally, I used Gobuster to scan for hidden files.
 
 
 ## Recommendations
-Username enumeration: When a username and password are entered incorrectly, the same error message is displayed.
+Username enumeration: When a username and password are entered incorrectly, the same error message is displayed.Never disclose which one didn't work.
 
 
-Never disclose which one didn't work.
+
 • SQL injection: Make use of prepared statements or parameterized queries. Never use raw data when creating SQL queries.
 input from the user.
 
