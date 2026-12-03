@@ -34,9 +34,6 @@ I further used WGET to download the PDFs after getting access to it
 
 Additionally, I used Gobuster to scan for hidden files.
 
-
-# Milestone 4 — Penetration Testing Report
-
 ##  Summary of my findings 
 
 | # | Vulnerability | Location | Risk |
