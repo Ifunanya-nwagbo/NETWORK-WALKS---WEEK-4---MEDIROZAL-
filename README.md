@@ -34,3 +34,17 @@ I further used WGET to download the PDFs after getting access to it
 
 Additionally, I used Gobuster to scan for hidden files
 
+
+# Milestone 4 — Penetration Testing Report
+
+##  Summary of my findings 
+
+| # | Vulnerability | Location | Risk |
+| :--- | :--- | :--- | :--- |
+| **1** | List of usernames on the login page | `patient/login.php`| 🔵 **Medium** |
+| **2** | SQL injection login bypass | `patient/login.php`  | 🔴 **Critical** |
+| **3** | Accessible encrypted PDFs following a login bypass | `patient/reports/`  | 🟠 **High** |
+| **4** | Wordlist-crackable weak PDF passwords | `patient_report_*.pdf` | 🟠 **High** |
+| **5** |Directory listing enabled but forgotten backup folder | `old/` |  🔵 **Medium** |
+| **6** | Shareholder information and confidential employee salaries in plain text | `old/mediroza_db_backup_2019.sql`  | 🔴 **Critical** |
+
