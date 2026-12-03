@@ -5,7 +5,7 @@ This was done strictly with my personal devices and systems and I was given offi
 
 
 ## INTRODUCTION
-This report includes using multiple Kali Linux tools to footprint the Medizoral.com domain (W4-PM1) and using John The Ripper to extract sensitive information like the document hashes.  Together, with this modules:  including the reconnaissance and the password hashing phase, I have successfully illustrated how an attacker proceeds to obtaining sensitive company data . I'm in the fourth week of my ongoing internship at Networkwalks. All commands were executed on a Windows computer running Kali Linux, SQL and AI. The precise command used, the outcome I saw, a screenshot as proof, and a brief explanation of the significance of the discovery from the perspective of an attacker are all included in each step below.
+This report includes using multiple Kali Linux tools to engage in reconnaissance on the Medizoral.com domain (W4-PM1) and using John The Ripper to extract sensitive information like the document hashes.  Together, with this modules:  including the reconnaissance and the password hashing phase, I have successfully illustrated how an attacker can possibly proceed to obtaining sensitive company data . I am currently in the fourth week of my ongoing internship at Networkwalks. All commands were executed on a Windows computer running Kali Linux virtual machine, SQL and AI. The precise command used, the outcome I saw, a screenshot as proof, and a brief explanation of the significance of the discovery from the perspective of an attacker are all included in each step below.
 
 
 ## TOOLS USED
