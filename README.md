@@ -48,14 +48,21 @@ Additionally, I used Gobuster to scan for hidden files.
 
 ## Recommendations
 Username enumeration: When a username and password are entered incorrectly, the same error message is displayed.
+
+
 Never disclose which one didn't work.
 • SQL injection: Make use of prepared statements or parameterized queries. Never use raw data when creating SQL queries.
 input from the user.
+
+
 • PDF access control: Keep PDFs behind appropriate access controls or outside of the web root. Make use of powerful
 distinct passwords for every file.
+
+
 • PDF metadata: Before distributing patient files, remove all metadata. Exiftool -all= filename.pdf can be used to
 tidy files.
-• Backup exposure and directory listing: Turn off directory listing for every folder. Take out or move outdated
-backup documents. Database backups should never be kept in a public web folder.
+
+
+• Backup exposure and directory listing: Turn off directory listing for every folder. Take out or move outdated backup documents. Database backups should never be kept in a public web folder.
 
 
